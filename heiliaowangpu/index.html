@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网曝社_热门爆料追踪_网络热点观察</title>
+<meta name="description" content="黑料网曝社专注热门爆料与网络热点观察，提供事件脉络梳理、信息甄别方法与理性讨论社区，帮助你还原完整事实。">
+<meta name="keywords" content="黑料网曝社,热门爆料,网络热点,爆料追踪,信息甄别">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b4c7e;
+  --brand-2:#3f6fb5;
+  --accent:#e2734a;
+  --accent-soft:#fbe9e1;
+  --ink:#18202c;
+  --ink-2:#41505f;
+  --muted:#6c7a8a;
+  --line:#dde4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(24,32,44,.08);
+  --wrap:min(1180px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:var(--wrap);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1rem + .6vw,1.35rem);color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:2rem;height:2rem;flex:0 0 auto;border-radius:9px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));font-size:.85rem;font-weight:700;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font:inherit;color:var(--ink);
+  cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+nav.main ul{list-style:none;display:flex;gap:clamp(.4rem,1.4vw,1.2rem);margin:0;padding:0}
+nav.main a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem .5rem;border-radius:8px;display:block;
+  transition:color .2s,background .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);background:var(--accent-soft);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(63,111,181,.22),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(226,115,74,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,4vw,3.6rem) 0 clamp(1.8rem,3.4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a8492a;font-weight:700;font-size:.8rem;
+  padding:.3rem .75rem;border-radius:999px;letter-spacing:.06em;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.8rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.96rem + .3vw,1.12rem);margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;border-radius:11px;
+  padding:.7rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(43,76,126,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(43,76,126,.32);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.6rem,1.5vw,1.2rem);margin-top:clamp(1.6rem,3vw,2.4rem)}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.15rem,1rem + 1vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,4rem) 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:70ch;margin-bottom:clamp(1.3rem,2.6vw,2.1rem)}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,1.95rem);margin:0 0 .6rem;line-height:1.35;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem);margin:0 0 .5rem;line-height:1.45}
+
+/* card grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,1.8vw,1.5rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6e8}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#e8eef7}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);background:#eef3fa;
+  border-radius:999px;padding:.2rem .65rem;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.35rem;font-size:.82rem;color:var(--muted)}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:9px;padding:.32rem .6rem;font:inherit;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f0b9a4;color:#b04c25}
+.mini-btn.saved{background:#eaf3ec;border-color:#b6d8be;color:#2f6b3f}
+
+/* filter bar */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.88rem;
+  color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;margin-left:auto}
+.searchbox input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font:inherit;font-size:.9rem;min-width:0;
+  width:min(260px,60vw);color:var(--ink);background:#fff;
+}
+.searchbox input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,111,181,.16)}
+.empty-note{display:none;color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+/* method / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.9rem,1.6vw,1.4rem)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;position:relative}
+.step .num{
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:700;font-size:.9rem;margin-bottom:.6rem;
+}
+.step p{color:var(--ink-2);font-size:.9rem;margin:.2rem 0 0}
+
+/* article list */
+.articles{display:grid;gap:clamp(.9rem,1.6vw,1.4rem)}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#c9d6e8;box-shadow:var(--shadow)}
+.article .date{
+  font-size:.78rem;font-weight:700;color:var(--brand);background:#eef3fa;border-radius:10px;padding:.5rem .6rem;
+  text-align:center;line-height:1.35;min-width:4.2rem;
+}
+.article p{color:var(--ink-2);font-size:.93rem;margin:.2rem 0 0}
+.article-meta{font-size:.8rem;color:var(--muted);margin-top:.5rem;display:flex;flex-wrap:wrap;gap:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:#c2d3ea;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.98rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-weight:700;font-size:1.1rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* about / quote */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,2.6vw,2.4rem);align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+blockquote{
+  margin:0;padding:1.1rem 1.2rem;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;
+  color:#8a3c1d;font-weight:600;font-size:.95rem;
+}
+.about-grid p{color:var(--ink-2)}
+.about-grid ul{padding-left:1.1rem;color:var(--ink-2);margin:.6rem 0 1rem}
+.about-grid li{margin:.25rem 0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#24406b);color:#fff;border-radius:18px;padding:clamp(1.6rem,3vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .5rem}
+.cta p{margin:0;color:#d6e2f5;max-width:52ch}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover{color:var(--brand);background:#eef4ff}
+
+/* footer */
+footer.site{background:#18202c;color:#c3cedd;padding:clamp(2rem,3.6vw,3rem) 0 1.4rem;margin-top:clamp(1.4rem,3vw,2.4rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.2rem,2.6vw,2.2rem)}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer.site a{color:#9fb2c9}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b9bb0;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#18202c;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.88rem;z-index:80;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.8rem,2vw,1.6rem);width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main{display:none;width:100%;order:3;border-top:1px solid var(--line);margin-top:.4rem}
+  nav.main.open{display:block}
+  .topbar{flex-wrap:wrap}
+  nav.main ul{flex-direction:column;gap:.1rem;padding:.5rem 0 .7rem}
+  nav.main a{padding:.6rem .5rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .searchbox{margin-left:0;width:100%}
+  .searchbox input{width:100%}
+  .cta{grid-template-columns:1fr;text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article .date{justify-self:start;min-width:0;padding:.25rem .7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap topbar">
+    <a class="logo" href="#top" aria-label="黑料网曝社 首页">
+      <span class="mark" aria-hidden="true">黑</span>
+      <span>黑料网曝社</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#feed">爆料追踪</a></li>
+        <li><a href="#method">甄别方法</a></li>
+        <li><a href="#brief">热点简报</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">黑料网曝社 · 热点观察与信息甄别</span>
+          <h1>黑料网曝社：把碎片<b class="hl">爆料</b>还原成可验证的事件脉络</h1>
+          <p class="lead">热点话题每天都在刷新，真正稀缺的是时间线、原始出处与交叉印证。黑料网曝社以公开信息为基础，对网络流传的爆料内容做线索归集、疑点标注与多方对照，让读者在短时间内看清事件走到了哪一步。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#feed">查看爆料追踪</a>
+            <a class="btn btn-ghost" href="#method">了解甄别方法</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1000&q=70" alt="黑料网曝社编辑部在屏幕前核对网络爆料信息的场景" loading="lazy" width="1000" height="667">
+          <figcaption>信息核对：每条爆料都保留出处、时间与可信度标记。</figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><b>1200+</b><span>累计追踪话题</span></div>
+        <div class="stat"><b>93%</b><span>线索标注出处率</span></div>
+        <div class="stat"><b>48h</b><span>热点响应节奏</span></div>
+        <div class="stat"><b>36万</b><span>月度理性读者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>爆料追踪：正在被广泛讨论的话题</h2>
+        <p>下面的话题来自公开渠道的高频讨论。黑料网曝社不对未经确认的内容作定性，只标注当前证据强度、争议焦点与是否有官方回应，方便读者自行判断。</p>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="话题筛选与搜索">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="文娱" type="button">文娱</button>
+        <button class="chip" data-filter="消费" type="button">消费</button>
+        <button class="chip" data-filter="科技" type="button">科技</button>
+        <button class="chip" data-filter="职场" type="button">职场</button>
+        <div class="searchbox">
+          <label for="search" class="skip">搜索话题</label>
+          <input id="search" type="search" placeholder="搜索话题关键词，如：代言、数据、面试" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="cardList">
+        <article class="card" data-cat="文娱" data-title="某选秀节目票数争议 现场数据被反复核对">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="选秀节目票数争议话题相关舞台现场照片" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">文娱</span>
+            <h3>选秀节目票数争议：三组数据口径的差异</h3>
+            <p>节目组公布的阶段票数与粉丝端统计存在出入，讨论集中在投票窗口、重复计票与展示顺序三处。目前没有权威第三方复核结果，建议以官方说明为准。</p>
+            <div class="card-foot">
+              <span>证据强度 · 中</span>
+              <span>
+                <button class="mini-btn like" type="button" aria-pressed="false">👍 <span class="n">128</span></button>
+                <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-title="网红餐厅代排队 黄牛报价与真实时长">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="网红餐厅排队与代排队服务讨论相关店面照片" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">消费</span>
+            <h3>网红餐厅代排队：报价链条是怎么形成的</h3>
+            <p>多段聊天记录显示代排队存在分时段加价。我们从门店取号规则、平台转售条款两个角度做了梳理，提醒消费者注意个人信息与退款风险。</p>
+            <div class="card-foot">
+              <span>证据强度 · 较高</span>
+              <span>
+                <button class="mini-btn like" type="button" aria-pressed="false">👍 <span class="n">96</span></button>
+                <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科技" data-title="智能硬件参数照抄 发布会对比截图">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="智能硬件参数争议话题相关电路板特写照片" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">科技</span>
+            <h3>智能硬件参数争议：同样的数字，不同的测试条件</h3>
+            <p>两家新品在续航、影像与散热指标上高度接近，网友质疑存在照抄。实际差异更多来自测试环境设定，我们列出三张对照表逐项说明。</p>
+            <div class="card-foot">
+              <span>证据强度 · 中</span>
+              <span>
+                <button class="mini-btn like" type="button" aria-pressed="false">👍 <span class="n">74</span></button>
+                <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场" data-title="大厂面试评分表流出 匿名帖可信度分析">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="职场面试评分表爆料话题相关办公讨论场景照片" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">职场</span>
+            <h3>面试评分表流出：匿名帖里哪些细节站得住</h3>
+            <p>匿名帖附带的表格版本号与在职员工描述不一致，评分维度却是行业内常见设计。我们把可验证与不可验证部分分开列出，避免误传。</p>
+            <div class="card-foot">
+              <span>证据强度 · 低</span>
+              <span>
+                <button class="mini-btn like" type="button" aria-pressed="false">👍 <span class="n">61</span></button>
+                <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文娱" data-title="短剧演员合约纠纷 拍摄周期与结算方式">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="短剧演员合约纠纷话题相关拍摄现场照片" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">文娱</span>
+            <h3>短剧合约纠纷：拍摄周期压缩带来的连锁反应</h3>
+            <p>争议集中在结算节点与超时补偿。结合公开备案信息与行业访谈，我们还原了一部短剧从立项到上线的排期，看问题究竟卡在哪一环。</p>
+            <div class="card-foot">
+              <span>证据强度 · 中</span>
+              <span>
+                <button class="mini-btn like" type="button" aria-pressed="false">👍 <span class="n">88</span></button>
+                <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-title="直播带货退货率争议 数据口径怎么算">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=70" alt="直播带货退货率争议话题相关商品打包照片" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">消费</span>
+            <h3>直播退货率争议：GMV与实收差额从哪里来</h3>
+            <p>退货率被反复引用却口径不一。我们拆解了成交额、发货额、结算额三个概念，并说明为什么同一场直播会出现多个版本的数字。</p>
+            <div class="card-foot">
+              <span>证据强度 · 较高</span>
+              <span>
+                <button class="mini-btn like" type="button" aria-pressed="false">👍 <span class="n">143</span></button>
+                <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的话题，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>甄别方法：黑料网曝社如何判断一条爆料</h2>
+        <p>爆料传播速度往往快于核实速度。我们把每一次整理拆成四个固定动作，让结论尽量建立在可复核的材料上，也欢迎读者按同样步骤自查。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>找出最早出处</h3>
+          <p>截图、转述、二次加工常被当作原始材料。先定位第一条公开发布记录与发布者身份，再判断后续传播是否发生了变化。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>核对时间与版本</h3>
+          <p>同一事件在不同时间可能被重新包装。比对时间戳、文件版本号与上下文，是识别旧闻翻新和局部截取的关键。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>寻找交叉印证</h3>
+          <p>至少两份相互独立的材料指向同一细节，才被视为可参考。单一匿名来源会被明确标注为低证据强度。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>标注疑点与回应</h3>
+          <p>把尚无定论的部分单独列出，并记录当事方或监管部门的公开回应，让读者看到进展而不是停在情绪上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brief">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热点简报：这一周值得留存的信息</h2>
+        <p>按时间倒序整理，每条都注明信息来源类型与当前进展。简报只做事实层梳理，观点留给讨论区。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <div class="date">12月<br>03日</div>
+          <div>
+            <h3>票数争议话题出现新回应，主办方补充说明了计票窗口</h3>
+            <p>主办方在公开声明中提到“分时段计入”，此前粉丝端统计的差异部分得到解释。仍有两处时间点未对齐，黑料网曝社已把两份材料并列展示，供读者对照。</p>
+            <div class="article-meta"><span>来源：公开声明</span><span>进展：部分澄清</span><span>标签：文娱</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date">12月<br>02日</div>
+          <div>
+            <h3>代排队报价链条梳理完成，平台转售条款成争议重点</h3>
+            <p>多家门店明确禁止号源转售，但执行方式不一。我们整理了三种常见加价节点，并提示读者注意预约手机号被占用的风险。</p>
+            <div class="article-meta"><span>来源：门店规则</span><span>进展：持续观察</span><span>标签：消费</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date">12月<br>01日</div>
+          <div>
+            <h3>硬件参数对照表更新，补充了散热测试的环境温度</h3>
+            <p>将测试环境温度统一为25摄氏度后，两款产品的续航差距收窄。此前流传的对比图未标注条件，这是造成误解的主要原因。</p>
+            <div class="article-meta"><span>来源：公开参数</span><span>进展：已更新</span><span>标签：科技</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date">11月<br>30日</div>
+          <div>
+            <h3>直播退货率口径说明上线，三个概念一次讲清</h3>
+            <p>成交额包含未支付订单，发货额扣除取消订单，结算额再减去退货与售后。不同环节给出的数字天然不同，讨论前先确认口径更重要。</p>
+            <div class="article-meta"><span>来源：行业公开资料</span><span>进展：已完成</span><span>标签：消费</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date">11月<br>28日</div>
+          <div>
+            <h3>短剧行业排期访谈整理，超时补偿条款被普遍简化</h3>
+            <p>受访制作人员提到，为了赶上线节点，补偿多以调休方式处理。相关话题下，读者对合约透明度的关注明显上升。</p>
+            <div class="article-meta"><span>来源：行业访谈</span><span>进展：持续观察</span><span>标签：文娱</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于爆料内容的使用边界、信息来源与参与方式，这里集中回答最常见的疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黑料网曝社发布的内容可以直接当作结论吗？</summary>
+          <p>不建议。我们提供的是线索梳理与证据强度标注，不是最终定性。涉及个人名誉、合同纠纷或法律责任的判断，应以当事方正式声明、监管机构通报或司法文书为准。</p>
+        </details>
+        <details>
+          <summary>为什么有些话题没有给出明确答案？</summary>
+          <p>因为公开材料不足以支持结论。我们宁可保留疑点，也不把猜测写成事实。页面中“证据强度”一栏会随新材料更新，读者可以回看历史版本。</p>
+        </details>
+        <details>
+          <summary>如何向黑料网曝社提供线索？</summary>
+          <p>可以通过页面底部的联系入口提交，建议同时说明材料来源、获取时间与是否可公开。涉及他人隐私的截图请先做必要遮挡处理，我们会优先处理可核实的部分。</p>
+        </details>
+        <details>
+          <summary>页面中的人物和品牌信息是否都经过核实？</summary>
+          <p>文中出现的主体均引用自公开发布的材料，但公开信息也可能存在误差。若发现描述不准确，可通过联系入口反馈，核实后会及时修正并说明修改内容。</p>
+        </details>
+        <details>
+          <summary>“证据强度”的三个等级分别代表什么？</summary>
+          <p>高：多份独立材料相互印证且有官方或当事方回应；中：存在可验证细节但关键环节仍有缺口；低：主要依赖单一匿名来源，尚未获得任何交叉印证。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow">关于黑料网曝社</span>
+          <h2>我们更愿意花时间核对，而不是抢第一分钟</h2>
+          <p>黑料网曝社是一个围绕热门爆料与网络热点建立的信息整理栏目。团队由内容编辑、事实核查与社区运营组成，日常工作是阅读大量公开材料，删掉重复与情绪化表达，把有价值的部分留下来。</p>
+          <ul>
+            <li>坚持标注原始出处，区分一手材料与二手转述；</li>
+            <li>对争议话题给出时间线，让读者看清变化过程；</li>
+            <li>评论区以事实补充为主，不鼓励人身攻击与传播隐私；</li>
+            <li>接受纠错反馈，修正记录公开可查。</li>
+          </ul>
+          <blockquote>爆料的样貌常常喧闹，但事实的声音很轻。我们的工作，是让后一种声音被听见。</blockquote>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="黑料网曝社编辑团队围坐讨论热点事件线索的场景" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>有线索，也欢迎按方法留下</h2>
+          <p>如果你手上有一份可以核实的材料，请附上来源与时间。我们会先确认可公开部分，再决定是否进入话题追踪。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黑料网曝社</h4>
+        <p style="margin:0;color:#9fb2c9;font-size:.9rem">以公开信息为基础的爆料线索整理与热点观察栏目。内容仅供讨论参考，不构成对任何主体的定性判断。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#feed">爆料追踪</a></li>
+          <li><a href="#method">甄别方法</a></li>
+          <li><a href="#brief">热点简报</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与反馈</h4>
+        <ul>
+          <li><a href="#about">关于团队</a></li>
+          <li><a href="#about">线索提交说明</a></li>
+          <li><a href="#faq">纠错与申诉</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黑料网曝社 · 热门爆料追踪与信息甄别</span>
+      <span>理性讨论，拒绝人身攻击</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardList .card');
+  var input=document.getElementById('search');
+  var empty=document.getElementById('emptyNote');
+  var current='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchCat=(current==='all'||cat===current);
+      var matchQ=(!q||title.indexOf(q)>-1||text.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      current=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var debounce=null;
+  input.addEventListener('input',function(){
+    clearTimeout(debounce);
+    debounce=setTimeout(function(){
+      applyFilter();
+      if(input.value.trim())showToast('已按关键词筛选话题');
+    },220);
+  });
+
+  // like / save
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-base')||n.textContent,10);
+      btn.setAttribute('data-base',base);
+      n.textContent=liked?(base+1):base;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已标记为值得关注':'已取消标记');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // back to top
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){totop.classList.add('show');}else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料网曝社",
+  "alternateName":"黑料网曝社 · 热门爆料追踪",
+  "url":"https://example.com/",
+  "description":"黑料网曝社专注热门爆料与网络热点观察，提供事件脉络梳理、信息甄别方法与理性讨论社区。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料网曝社",
+    "description":"以公开信息为基础的爆料线索整理与热点观察栏目"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
